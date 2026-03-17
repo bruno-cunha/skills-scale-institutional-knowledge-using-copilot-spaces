@@ -38,3 +38,29 @@ Guidance for managing day-to-day execution and tracking progress toward project 
 - [ ] CI configured for tests and lint
 - [ ] Regular demos scheduled
 - [ ] Risk register updated weekly
+
+### Success Metric Definitions
+
+Success metrics must be defined before execution begins and tracked throughout the project. Each metric should be linked to a role owner who is accountable for measurement and reporting.
+
+| Metric | Description | Role Owner |
+|---|---|---|
+| Sprint velocity | Story points completed per sprint vs. planned | Project Manager (PM) |
+| Deployment frequency | Number of successful deployments per sprint/week | DevOps / Release Engineer |
+| Defect escape rate | Defects found in production vs. caught in QA | QA / Testing |
+| User task success rate | % of users completing key flows without errors (from usability studies) | UX Lead |
+| Feature adoption rate | % of target users actively using a released feature | Data Analyst |
+| Stakeholder satisfaction | Stakeholder-reported alignment and satisfaction (survey or feedback) | Stakeholder Coordinator |
+| Time to recovery (MTTR) | Average time to restore service after a production incident | DevOps / Release Engineer |
+| Test coverage | % of code covered by automated tests | Developers |
+| Backlog health | % of backlog items with clear acceptance criteria | Product Manager (PdM) |
+
+#### Checklist: Success Metrics Readiness
+- [ ] **PM**: Success metrics reviewed and agreed upon at project kickoff
+- [ ] **PdM**: Each metric tied to a project goal or OKR from the Project One-pager
+- [ ] **Data Analyst**: Instrumentation and data collection in place before first release
+- [ ] **DevOps / Release Engineer**: Deployment and incident metrics tracked in monitoring dashboards
+- [ ] **QA / Testing**: Acceptance criteria include measurable quality thresholds
+- [ ] **UX Lead**: Usability success criteria defined and incorporated into UX acceptance criteria
+- [ ] **PM**: Metrics reviewed at every sprint retrospective and milestone review
+- [ ] **Stakeholder Coordinator**: Metrics summaries included in stakeholder updates

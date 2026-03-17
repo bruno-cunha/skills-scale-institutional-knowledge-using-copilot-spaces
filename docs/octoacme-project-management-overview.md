@@ -14,11 +14,18 @@ Applies to all cross-functional projects that deliver product features, services
 - Psychological safety: encourage feedback and learning.
 
 ## Core Roles
-- Project Manager (PM): coordinates delivery, schedules, risk, communications.
-- Product Manager (PdM): defines outcomes, prioritizes backlog, and measures success.
-- Developers: implement features, collaborate on design and testability.
-- QA/Testing: validate quality and acceptance criteria.
-- Stakeholders: provide inputs and approvals.
+- **Project Manager (PM)**: coordinates delivery, schedules, risk, and communications; owns the project plan and escalation path.
+- **Product Manager (PdM)**: defines outcomes, prioritizes the backlog, and measures success through data-driven decisions.
+- **Developers**: implement features, collaborate on design and testability, and contribute to technical risk identification.
+- **QA / Testing**: validate quality and acceptance criteria; define test plans and sign off on releases.
+- **UX Lead**: owns user experience strategy, conducts user research, reviews designs, and ensures usability across the product.
+- **DevOps / Release Engineer**: manages CI/CD pipelines, infrastructure as code, reliable deployments, and production health monitoring.
+- **Data Analyst**: defines and tracks product metrics, builds dashboards, and provides data-driven insight to support decisions.
+- **Stakeholder Coordinator**: central contact for stakeholder groups, consolidates requirements and feedback, and coordinates reviews.
+- **External Consultant**: provides specialized expertise for scoped engagements (e.g., architecture, security, process audits).
+- **Stakeholders**: provide inputs and approvals; participate in reviews and decision gates.
+
+> For full role descriptions, responsibilities, and interaction maps, see [octoacme-roles-and-personas.md](octoacme-roles-and-personas.md).
 
 ## Key Artifacts
 - Project Charter / One-pager

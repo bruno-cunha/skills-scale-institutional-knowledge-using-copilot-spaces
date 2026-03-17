@@ -41,3 +41,26 @@ Move to planning when:
 - Success metrics are clear
 - Stakeholders agree on priority
 - Team availability is confirmed
+
+## Roles & Personas Alignment During Onboarding
+
+Before transitioning to the planning phase, ensure every active role from the [OctoAcme Roles and Personas](octoacme-roles-and-personas.md) document that applies to this project is identified and onboarded. This alignment step prevents responsibility gaps and ensures clear ownership from day one.
+
+| Role | Onboarding Action | Owner |
+|---|---|---|
+| Project Manager (PM) | Confirm engagement and assign as project lead | Sponsor |
+| Product Manager (PdM) | Review and approve Problem Statement and success metrics | PM |
+| Developers | Introduce to project scope and technical context | PM / PdM |
+| QA / Testing | Share acceptance criteria expectations and quality gates | PM / PdM |
+| UX Lead | Brief on user research needs and design expectations | PdM |
+| DevOps / Release Engineer | Align on CI/CD, environment, and release strategy requirements | PM / Tech Lead |
+| Data Analyst | Define metrics instrumentation requirements | PdM |
+| Stakeholder Coordinator | Compile stakeholder register and communication plan | PM |
+| External Consultant | Define scope of engagement and expected deliverables | PM / Sponsor |
+
+### Onboarding Checklist
+- [ ] All applicable roles identified and named in the Project One-pager
+- [ ] Role responsibilities and expectations communicated to each team member
+- [ ] Stakeholder register created with communication preferences noted
+- [ ] Each team member has access to the project repo, board, and relevant docs
+- [ ] Roles cross-referenced with risk register for ownership assignments
